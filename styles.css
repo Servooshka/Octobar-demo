@@ -688,7 +688,7 @@ th {
   font-weight: 700;
 }
 
-/* Team cards (index, startups). Element-qualified so they win over .prose ul/li */
+/* Team cards (index). Element-qualified so they win over .prose ul/li */
 ul.team {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));

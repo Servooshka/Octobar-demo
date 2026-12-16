@@ -548,14 +548,6 @@ p {
   margin: 0;
 }
 
-/* Startups teaser */
-.teaser {
-  background: linear-gradient(135deg, var(--c-surface) 0%, var(--c-wood) 100%);
-  border: 1px solid var(--c-line);
-  border-radius: var(--radius);
-  padding: clamp(20px, 4vw, 40px);
-}
-
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--c-line);
@@ -582,7 +574,7 @@ p {
   gap: 6px;
 }
 
-/* Long-form pages (startups, privacy) */
+/* Long-form pages (press, privacy) */
 .prose {
   max-width: 74ch;
   padding-block: 56px 72px;
